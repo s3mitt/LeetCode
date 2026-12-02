@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3588-find-maximum-area-of-a-triangle](https://github.com/s3mitt/LeetCode/tree/master/3588-find-maximum-area-of-a-triangle) |
 | [3618-split-array-by-prime-indices](https://github.com/s3mitt/LeetCode/tree/master/3618-split-array-by-prime-indices) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/s3mitt/LeetCode/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/s3mitt/LeetCode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/s3mitt/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/s3mitt/LeetCode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3665-twisted-mirror-path-count](https://github.com/s3mitt/LeetCode/tree/master/3665-twisted-mirror-path-count) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/s3mitt/LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3588-find-maximum-area-of-a-triangle](https://github.com/s3mitt/LeetCode/tree/master/3588-find-maximum-area-of-a-triangle) |
 | [3618-split-array-by-prime-indices](https://github.com/s3mitt/LeetCode/tree/master/3618-split-array-by-prime-indices) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/s3mitt/LeetCode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/s3mitt/LeetCode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3750-minimum-number-of-flips-to-reverse-binary-string](https://github.com/s3mitt/LeetCode/tree/master/3750-minimum-number-of-flips-to-reverse-binary-string) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/s3mitt/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
@@ -599,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/s3mitt/LeetCode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3464-maximize-the-distance-between-points-on-a-square](https://github.com/s3mitt/LeetCode/tree/master/3464-maximize-the-distance-between-points-on-a-square) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/s3mitt/LeetCode/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/s3mitt/LeetCode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3886-sum-of-sortable-integers](https://github.com/s3mitt/LeetCode/tree/master/3886-sum-of-sortable-integers) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/s3mitt/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3975-filter-occupied-intervals](https://github.com/s3mitt/LeetCode/tree/master/3975-filter-occupied-intervals) |
@@ -662,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/s3mitt/LeetCode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2971-find-polygon-with-the-largest-perimeter](https://github.com/s3mitt/LeetCode/tree/master/2971-find-polygon-with-the-largest-perimeter) |
 | [3588-find-maximum-area-of-a-triangle](https://github.com/s3mitt/LeetCode/tree/master/3588-find-maximum-area-of-a-triangle) |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/s3mitt/LeetCode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/s3mitt/LeetCode/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/s3mitt/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
@@ -832,4 +836,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/s3mitt/LeetCode/tree/master/1201-ugly-number-iii) |
+## Game Theory
+|  |
+| ------- |
+| [3627-maximum-median-sum-of-subsequences-of-size-3](https://github.com/s3mitt/LeetCode/tree/master/3627-maximum-median-sum-of-subsequences-of-size-3) |
 <!---LeetCode Topics End-->
