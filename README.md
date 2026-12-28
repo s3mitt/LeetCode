@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/s3mitt/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/s3mitt/LeetCode/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/s3mitt/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/s3mitt/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [3975-filter-occupied-intervals](https://github.com/s3mitt/LeetCode/tree/master/3975-filter-occupied-intervals) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/s3mitt/LeetCode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/s3mitt/LeetCode/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
@@ -397,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3654-minimum-sum-after-divisible-sum-deletions](https://github.com/s3mitt/LeetCode/tree/master/3654-minimum-sum-after-divisible-sum-deletions) |
 | [3903-smallest-stable-index-i](https://github.com/s3mitt/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/s3mitt/LeetCode/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/s3mitt/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 | [4012-count-of-unfinished-tasks-after-each-shift](https://github.com/s3mitt/LeetCode/tree/master/4012-count-of-unfinished-tasks-after-each-shift) |
 | [4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i](https://github.com/s3mitt/LeetCode/tree/master/4063-longest-subarray-divisible-by-k-with-at-most-one-negation-i) |
 ## Heap (Priority Queue)
