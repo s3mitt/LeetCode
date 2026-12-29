@@ -1,23 +1,15 @@
 class Solution {
     public int[] findThePrefixCommonArray(int[] A, int[] B) {
         int n = A.length;
-        int[] prefixCommonArray = new int[n];
+        int[] result = new int[n];
+        int[] freq = new int[n + 1];
+        int common = 0;
 
-        Set<Integer> elementsInA = new HashSet<Integer>();
-        Set<Integer> elementsInB = new HashSet<Integer>();
-
-        for (int currentIndex = 0; currentIndex < n; ++currentIndex) {
-            elementsInA.add(A[currentIndex]);
-            elementsInB.add(B[currentIndex]);
-
-            int commonCount = 0;
-            for (int element : elementsInA) {
-                if (elementsInB.contains(element)) {
-                    ++commonCount;
-                }
-            }
-            prefixCommonArray[currentIndex] = commonCount;
+        for (int i = 0; i < n; i++) {
+            if (++freq[A[i]] == 2) common++;
+            if (++freq[B[i]] == 2) common++;
+            result[i] = common;
         }
-        return prefixCommonArray;
+        return result;
     }
 }
