@@ -539,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/s3mitt/LeetCode/tree/master/0278-first-bad-version) |
 | [0436-find-right-interval](https://github.com/s3mitt/LeetCode/tree/master/0436-find-right-interval) |
 | [0475-heaters](https://github.com/s3mitt/LeetCode/tree/master/0475-heaters) |
 | [0713-subarray-product-less-than-k](https://github.com/s3mitt/LeetCode/tree/master/0713-subarray-product-less-than-k) |
@@ -987,4 +988,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/s3mitt/LeetCode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/s3mitt/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
